@@ -1,0 +1,79 @@
+TC_ID,Module,User_Story_ID,Test_Scenario,Test_Type,Priority,Precondition,Test_Steps,Test_Data,Expected_Result,Actual_Result,Status
+TC-001,Registration,US-06,Submit completely empty form,Negative,Critical,Registration page is open,Open form; click Register without input,all fields empty,Validation error shown; not submitted,,Not Executed
+TC-002,Registration,US-06,Submit with only First Name blank,Negative,High,Registration page is open,Fill all except First Name; Register,First Name=empty,Error for missing First Name,,Not Executed
+TC-003,Registration,US-06,Submit with only Last Name blank,Negative,High,Registration page is open,Fill all except Last Name; Register,Last Name=empty,Error for missing Last Name,,Not Executed
+TC-004,Registration,US-06,Submit with only Address blank,Negative,High,Registration page is open,Fill all except Address; Register,Address=empty,Error for missing Address,,Not Executed
+TC-005,Registration,US-06,Submit with only City blank,Negative,High,Registration page is open,Fill all except City; Register,City=empty,Error for missing City,,Not Executed
+TC-006,Registration,US-06,Submit with only State blank,Negative,High,Registration page is open,Fill all except State; Register,State=empty,Error for missing State,,Not Executed
+TC-007,Registration,US-06,Submit with only ZIP blank,Negative,High,Registration page is open,Fill all except ZIP; Register,ZIP=empty,Error for missing ZIP,,Not Executed
+TC-008,Registration,US-06,Submit with only Phone blank,Negative,High,Registration page is open,Fill all except Phone; Register,Phone=empty,Error for missing Phone,,Not Executed
+TC-009,Registration,US-06,Submit with only SSN blank,Negative,High,Registration page is open,Fill all except SSN; Register,SSN=empty,Error for missing SSN,,Not Executed
+TC-010,Registration,US-06,Submit with only Username blank,Negative,High,Registration page is open,Fill all except Username; Register,Username=empty,Error for missing Username,,Not Executed
+TC-011,Registration,US-06,Submit with only Password blank,Negative,High,Registration page is open,Fill all except Password; Register,Password=empty,Error for missing Password,,Not Executed
+TC-012,Registration,US-06,Submit with only Confirm Password blank,Negative,High,Registration page is open,Fill all except Confirm Password; Register,Confirm Password=empty,Error for missing Confirm Password,,Not Executed
+TC-013,Registration,US-01,First name invalid 'John123',Negative,High,Registration page is open,Enter invalid first name; Register,firstName=John123,Rejected: letters only,,Not Executed
+TC-014,Registration,US-01,First name invalid 'Ja@ne',Negative,High,Registration page is open,Enter invalid first name; Register,firstName=Ja@ne,Rejected: letters only,,Not Executed
+TC-015,Registration,US-01,First name invalid '12345',Negative,High,Registration page is open,Enter invalid first name; Register,firstName=12345,Rejected: letters only,,Not Executed
+TC-016,Registration,US-01,First name invalid 'M!ke',Negative,High,Registration page is open,Enter invalid first name; Register,firstName=M!ke,Rejected: letters only,,Not Executed
+TC-017,Registration,US-01,Last name invalid 'Doe9',Negative,High,Registration page is open,Enter invalid last name; Register,lastName=Doe9,Rejected: letters only,,Not Executed
+TC-018,Registration,US-01,Last name invalid 'Sm!th',Negative,High,Registration page is open,Enter invalid last name; Register,lastName=Sm!th,Rejected: letters only,,Not Executed
+TC-019,Registration,US-01,Last name invalid '007',Negative,High,Registration page is open,Enter invalid last name; Register,lastName=007,Rejected: letters only,,Not Executed
+TC-020,Registration,US-02,City invalid 'Austin1',Negative,High,Registration page is open,Enter invalid city; Register,city=Austin1,Rejected: letters only,,Not Executed
+TC-021,Registration,US-02,City invalid 'New!York',Negative,High,Registration page is open,Enter invalid city; Register,city=New!York,Rejected: letters only,,Not Executed
+TC-022,Registration,US-02,City invalid '90210',Negative,High,Registration page is open,Enter invalid city; Register,city=90210,Rejected: letters only,,Not Executed
+TC-023,Registration,US-02,State invalid 'T',Negative,High,Registration page is open,Enter invalid state; Register,state=T,Rejected: exactly 2 letters,,Not Executed
+TC-024,Registration,US-02,State invalid 'TEX',Negative,High,Registration page is open,Enter invalid state; Register,state=TEX,Rejected: exactly 2 letters,,Not Executed
+TC-025,Registration,US-02,State invalid 'T1',Negative,High,Registration page is open,Enter invalid state; Register,state=T1,Rejected: exactly 2 letters,,Not Executed
+TC-026,Registration,US-02,State invalid '12',Negative,High,Registration page is open,Enter invalid state; Register,state=12,Rejected: exactly 2 letters,,Not Executed
+TC-027,Registration,US-02,State invalid 'texas',Negative,High,Registration page is open,Enter invalid state; Register,state=texas,Rejected: exactly 2 letters,,Not Executed
+TC-028,Registration,US-02,ZIP invalid '123',Negative,High,Registration page is open,Enter invalid zip; Register,zip=123,Rejected: exactly 5 digits,,Not Executed
+TC-029,Registration,US-02,ZIP invalid '123456',Negative,High,Registration page is open,Enter invalid zip; Register,zip=123456,Rejected: exactly 5 digits,,Not Executed
+TC-030,Registration,US-02,ZIP invalid 'ABCDE',Negative,High,Registration page is open,Enter invalid zip; Register,zip=ABCDE,Rejected: exactly 5 digits,,Not Executed
+TC-031,Registration,US-02,ZIP invalid '12A45',Negative,High,Registration page is open,Enter invalid zip; Register,zip=12A45,Rejected: exactly 5 digits,,Not Executed
+TC-032,Registration,US-02,ZIP invalid '',Negative,High,Registration page is open,Enter invalid zip; Register,zip=,Rejected: exactly 5 digits,,Not Executed
+TC-033,Registration,US-03,Phone invalid '12345',Negative,High,Registration page is open,Enter invalid phone; Register,phone=12345,Rejected: exactly 10 digits,,Not Executed
+TC-034,Registration,US-03,Phone invalid '12345678901',Negative,High,Registration page is open,Enter invalid phone; Register,phone=12345678901,Rejected: exactly 10 digits,,Not Executed
+TC-035,Registration,US-03,Phone invalid '98765abcde',Negative,High,Registration page is open,Enter invalid phone; Register,phone=98765abcde,Rejected: exactly 10 digits,,Not Executed
+TC-036,Registration,US-03,Phone invalid '123-456-78',Negative,High,Registration page is open,Enter invalid phone; Register,phone=123-456-78,Rejected: exactly 10 digits,,Not Executed
+TC-037,Registration,US-04,SSN invalid '12345',Negative,High,Registration page is open,Enter invalid ssn; Register,ssn=12345,Rejected: exactly 9 digits,,Not Executed
+TC-038,Registration,US-04,SSN invalid '1234567890',Negative,High,Registration page is open,Enter invalid ssn; Register,ssn=1234567890,Rejected: exactly 9 digits,,Not Executed
+TC-039,Registration,US-04,SSN invalid '12345abcd',Negative,High,Registration page is open,Enter invalid ssn; Register,ssn=12345abcd,Rejected: exactly 9 digits,,Not Executed
+TC-040,Registration,US-04,SSN invalid '123-45-678',Negative,High,Registration page is open,Enter invalid ssn; Register,ssn=123-45-678,Rejected: exactly 9 digits,,Not Executed
+TC-041,Registration,US-05,Password mismatch,Negative,High,Registration page is open,Enter mismatched confirm password; Register,password!=confirm,Rejected: passwords must match,,Not Executed
+TC-042,Registration,US-05,Duplicate username,Negative,High,Registration page is open,Register an existing username,username=existing,Rejected: username taken,,Not Executed
+TC-043,Registration,US-02,ZIP exactly 5 digits,Boundary,Medium,Registration page is open,Enter zip 12345,zip=12345,Accepted at field level,,Not Executed
+TC-044,Registration,US-02,State exactly 2 letters,Boundary,Medium,Registration page is open,Enter state TX,state=TX,Accepted at field level,,Not Executed
+TC-045,Registration,US-03,Phone exactly 10 digits,Boundary,Medium,Registration page is open,Enter 10-digit phone,phone=5125550123,Accepted at field level,,Not Executed
+TC-046,Registration,US-04,SSN exactly 9 digits,Boundary,Medium,Registration page is open,Enter 9-digit ssn,ssn=123456789,Accepted at field level,,Not Executed
+TC-047,Registration,US-07,Successful registration valid data,Positive,Low,Registration page is open,Fill all valid unique; Register,valid unique customer,Registered; confirmation shown,,Not Executed
+TC-048,Registration,US-01,Names with valid letters accepted,Positive,Low,Registration page is open,Enter John / Smith,firstName=John lastName=Smith,Accepted,,Not Executed
+TC-049,Open Account,US-08,Open without account type,Negative,High,User logged in,Leave type unset; Open,type=none,Blocked: type required,,Not Executed
+TC-050,Open Account,US-09,Open without source account,Negative,High,User logged in,Leave source unset; Open,source=none,Blocked: source required,,Not Executed
+TC-051,Open Account,US-08,Open with neither field,Negative,High,User logged in,Open immediately,type & source none,Blocked with error,,Not Executed
+TC-052,Open Account,US-09,Source dropdown loads dynamically,Boundary,Medium,User logged in,Open page; inspect dropdown,dynamic load,At least one account present,,Not Executed
+TC-053,Open Account,US-08,Toggle CHECKING then SAVINGS,Boundary,Medium,User logged in,Select each type,type switch,Both selectable,,Not Executed
+TC-054,Open Account,US-10,Open CHECKING successfully,Positive,Low,User logged in,Select CHECKING + source; Open,CHECKING,New account number shown,,Not Executed
+TC-055,Open Account,US-10,Open SAVINGS successfully,Positive,Low,User logged in,Select SAVINGS + source; Open,SAVINGS,New account number shown,,Not Executed
+TC-056,Registration,US-02,City valid single word,Positive,Low,Registration page is open,Enter Austin,city=Austin,Accepted,,Not Executed
+TC-057,Registration,US-02,Address alphanumeric accepted,Positive,Low,Registration page is open,Enter 100 Main St,address=100 Main St,Accepted,,Not Executed
+TC-058,Registration,US-05,Username length boundary min,Boundary,Medium,Registration page is open,Enter short username,username=ab,Field-level accept/reject observed,,Not Executed
+TC-059,Registration,US-05,Password valid complexity,Positive,Low,Registration page is open,Enter strong password,password=Passw0rd!,Accepted,,Not Executed
+TC-060,Open Account,US-10,Newly opened account appears in list,Positive,Low,User logged in,Open account; check accounts page,post-open,New account listed,,Not Executed
+TC-061,Open Account,US-08,Default selected type is valid,Boundary,Medium,User logged in,Inspect default type value,default type,CHECKING or SAVINGS default,,Not Executed
+TC-062,Fund Transfer,US-13,Transfer reflected in account activity,Positive,Low,User logged in,Transfer; view activity,post-transfer,Debit/credit visible,,Not Executed
+TC-063,Fund Transfer,US-11,Amount with 2 decimals accepted,Boundary,Medium,User logged in,Enter 10.50; Transfer,amount=10.50,Accepted if funded,,Not Executed
+TC-064,Fund Transfer,US-12,From/To swap still valid,Positive,Low,User logged in,Swap accounts; Transfer,swap accounts,Confirmation shown,,Not Executed
+TC-065,Registration,US-07,Re-registration blocked after success,Boundary,Medium,Registration page is open,Register same data twice,duplicate submit,Second attempt handled,,Not Executed
+TC-066,Fund Transfer,US-11,Transfer amount invalid '',Negative,Critical,User logged in,Enter invalid amount; Transfer,amount=,Blocked: numeric positive required,,Not Executed
+TC-067,Fund Transfer,US-11,Transfer amount invalid 'abc',Negative,Critical,User logged in,Enter invalid amount; Transfer,amount=abc,Blocked: numeric positive required,,Not Executed
+TC-068,Fund Transfer,US-11,Transfer amount invalid '-50',Negative,Critical,User logged in,Enter invalid amount; Transfer,amount=-50,Blocked: numeric positive required,,Not Executed
+TC-069,Fund Transfer,US-11,Transfer amount invalid '0',Negative,Critical,User logged in,Enter invalid amount; Transfer,amount=0,Blocked: numeric positive required,,Not Executed
+TC-070,Fund Transfer,US-11,Transfer amount invalid '10.5.5',Negative,Critical,User logged in,Enter invalid amount; Transfer,amount=10.5.5,Blocked: numeric positive required,,Not Executed
+TC-071,Fund Transfer,US-11,Transfer amount invalid '!!',Negative,Critical,User logged in,Enter invalid amount; Transfer,amount=!!,Blocked: numeric positive required,,Not Executed
+TC-072,Fund Transfer,US-11,Amount exceeding balance,Negative,High,User logged in,Enter huge amount; Transfer,amount=99999999,Blocked/insufficient funds,,Not Executed
+TC-073,Fund Transfer,US-12,Transfer without From account,Negative,High,User logged in,Leave From unset; Transfer,from=none,Blocked: From required,,Not Executed
+TC-074,Fund Transfer,US-12,Transfer without To account,Negative,High,User logged in,Leave To unset; Transfer,to=none,Blocked: To required,,Not Executed
+TC-075,Fund Transfer,US-12,Transfer same From and To,Negative,High,User logged in,Select identical accounts,from==to,Blocked/warning,,Not Executed
+TC-076,Fund Transfer,US-11,Amount exactly 0.01 minimum,Boundary,Medium,User logged in,Enter 0.01; Transfer,amount=0.01,Accepted if funded,,Not Executed
+TC-077,Fund Transfer,US-12,Dropdowns load dynamically,Boundary,Medium,User logged in,Open page; inspect dropdowns,dynamic load,Accounts present in both,,Not Executed
+TC-078,Fund Transfer,US-13,Successful transfer,Positive,Low,User logged in,Valid amount + accounts; Transfer,amount=10,Confirmation with amount+accounts,,Not Executed

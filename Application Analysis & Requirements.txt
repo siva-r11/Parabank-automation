@@ -1,0 +1,100 @@
+============================================================
+APPLICATION ANALYSIS & REQUIREMENTS
+TekBank (ParaBank) — Registration, Open Account, Fund Transfer
+============================================================
+
+Application URL: http://webapps.tekstac.com:9090/tekbank
+Registration:   http://webapps.tekstac.com:9090/tekbank/register.htm
+
+>>> ACTION REQUIRED BEFORE EXECUTION <<<
+The element IDs below are the ParaBank/TekBank conventional IDs. During
+Step 1 you MUST open each form, inspect the live DOM (right-click >
+Inspect), and confirm/correct every ID. Update src/.../pages/*.java to
+match. This document is graded on YOUR discovered findings.
+
+------------------------------------------------------------
+MODULE 1 — REGISTRATION (US-01 .. US-07)  |  11 fields
+------------------------------------------------------------
+FIELD              | ELEMENT ID (verify)          | TYPE
+First Name         | customer.firstName           | text
+Last Name          | customer.lastName            | text
+Address            | customer.address.street      | text
+City               | customer.address.city        | text
+State              | customer.address.state       | text
+ZIP Code           | customer.address.zipCode     | text
+Phone              | customer.phoneNumber         | text
+SSN                | customer.ssn                 | text
+Username           | customer.username            | text
+Password           | customer.password            | password
+Confirm Password   | repeatedPassword             | password
+Register button    | input[value='Register']      | submit
+
+ACCEPTANCE CRITERIA
+US-01 Personal Name: First and last name accepted; letters only.
+US-02 Address Info:  Address, City (letters), State (2 letters),
+      ZIP (5 digits) captured.
+US-03 Contact:       Phone stored as exactly 10 numeric digits.
+US-04 Identity:      SSN stored as exactly 9 numeric digits.
+US-05 Credentials:   Username unique; password + confirmation match.
+US-06 Required:      Submitting with ANY of the 11 fields empty shows a
+      validation error; registration does not proceed.
+US-07 Success:       Valid unique data registers the user and shows a
+      confirmation / logged-in state.
+
+VALIDATION RULES
+- Name fields & City: letters only; digits & symbols rejected.
+- State: exactly 2 alphabetic characters.
+- ZIP: exactly 5 numeric digits.
+- Phone: exactly 10 numeric digits.
+- SSN: exactly 9 numeric digits.
+- All 11 fields mandatory.
+
+------------------------------------------------------------
+MODULE 2 — OPEN NEW ACCOUNT (US-08 .. US-10)
+------------------------------------------------------------
+CONTROL            | ELEMENT ID (verify)   | TYPE
+Account Type       | type                  | select (CHECKING/SAVINGS)
+Source Account     | fromAccountId         | select (dynamic)
+Open button        | input[value='Open New Account'] | submit
+New Account ID     | newAccountId          | span (confirmation)
+
+ACCEPTANCE CRITERIA
+US-08: Account type must be chosen (CHECKING or SAVINGS) before opening.
+US-09: A source account must be chosen from the dynamically loaded
+       dropdown to fund the new account.
+US-10: On success a new account number is displayed as confirmation.
+
+VALIDATION RULES
+- Account Type: must be selected.
+- Source Account: must be selected from dynamic dropdown.
+- "$100.00" is a static display label — do NOT test it.
+
+------------------------------------------------------------
+MODULE 3 — FUND TRANSFER (US-11 .. US-13)
+------------------------------------------------------------
+CONTROL            | ELEMENT ID (verify)   | TYPE
+Amount             | amount                | text
+From Account       | fromAccountId         | select (dynamic)
+To Account         | toAccountId           | select (dynamic)
+Transfer button    | input[value='Transfer']| submit
+Result             | transferResult        | div (confirmation)
+
+ACCEPTANCE CRITERIA
+US-11: Amount is mandatory, numeric, and greater than zero.
+US-12: From and To accounts chosen from dynamic dropdowns.
+US-13: On success a confirmation shows amount, from-account, to-account.
+
+VALIDATION RULES
+- Amount: mandatory, numeric, positive (> 0).
+- From Account: selected from dynamic dropdown.
+- To Account: selected from dynamic dropdown.
+
+------------------------------------------------------------
+EMPTY / INVALID SUBMISSION OBSERVATIONS (fill during Step 1)
+------------------------------------------------------------
+[ Record here what the app ACTUALLY does when you submit empty forms
+  and invalid values. Example format: ]
+- Registration empty submit -> (observed: ______________________)
+- Registration name "John123" -> (observed: ___________________)
+- Transfer amount "-50" -> (observed: _________________________)
+These observations become your defect_report.json entries.

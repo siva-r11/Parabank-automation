@@ -1,0 +1,98 @@
+[
+  {
+    "defect_id": "DEF-001",
+    "module": "Registration",
+    "user_story_id": "US-06",
+    "severity": "Critical",
+    "title": "Empty form submission not blocked",
+    "input_entered": "all 11 fields empty",
+    "actual_behavior": "REPLACE WITH OBSERVED BEHAVIOR FROM EXECUTION",
+    "expected_behavior": "All 11 mandatory fields must trigger a validation error and block submission",
+    "test_case_id": "TC-001",
+    "timestamp": "REPLACE_AT_RUNTIME"
+  },
+  {
+    "defect_id": "DEF-002",
+    "module": "Registration",
+    "user_story_id": "US-01",
+    "severity": "High",
+    "title": "Name field accepts digits/symbols",
+    "input_entered": "firstName=John123",
+    "actual_behavior": "REPLACE WITH OBSERVED BEHAVIOR FROM EXECUTION",
+    "expected_behavior": "Name fields must reject numbers and special characters (letters only)",
+    "test_case_id": "TC-013",
+    "timestamp": "REPLACE_AT_RUNTIME"
+  },
+  {
+    "defect_id": "DEF-003",
+    "module": "Registration",
+    "user_story_id": "US-02",
+    "severity": "High",
+    "title": "State accepts more/less than 2 letters",
+    "input_entered": "state=TEX",
+    "actual_behavior": "REPLACE WITH OBSERVED BEHAVIOR FROM EXECUTION",
+    "expected_behavior": "State must be exactly 2 alphabetic characters",
+    "test_case_id": "TC-022",
+    "timestamp": "REPLACE_AT_RUNTIME"
+  },
+  {
+    "defect_id": "DEF-004",
+    "module": "Registration",
+    "user_story_id": "US-02",
+    "severity": "High",
+    "title": "ZIP accepts non-5-digit values",
+    "input_entered": "zip=123",
+    "actual_behavior": "REPLACE WITH OBSERVED BEHAVIOR FROM EXECUTION",
+    "expected_behavior": "ZIP must be exactly 5 numeric digits",
+    "test_case_id": "TC-027",
+    "timestamp": "REPLACE_AT_RUNTIME"
+  },
+  {
+    "defect_id": "DEF-005",
+    "module": "Registration",
+    "user_story_id": "US-03",
+    "severity": "High",
+    "title": "Phone accepts non-10-digit values",
+    "input_entered": "phone=12345",
+    "actual_behavior": "REPLACE WITH OBSERVED BEHAVIOR FROM EXECUTION",
+    "expected_behavior": "Phone must be exactly 10 numeric digits",
+    "test_case_id": "TC-032",
+    "timestamp": "REPLACE_AT_RUNTIME"
+  },
+  {
+    "defect_id": "DEF-006",
+    "module": "Open Account",
+    "user_story_id": "US-08",
+    "severity": "High",
+    "title": "Account opened without account type",
+    "input_entered": "account type = none",
+    "actual_behavior": "REPLACE WITH OBSERVED BEHAVIOR FROM EXECUTION",
+    "expected_behavior": "Missing account type must be blocked",
+    "test_case_id": "TC-055",
+    "timestamp": "REPLACE_AT_RUNTIME"
+  },
+  {
+    "defect_id": "DEF-007",
+    "module": "Fund Transfer",
+    "user_story_id": "US-11",
+    "severity": "Critical",
+    "title": "Negative transfer amount accepted",
+    "input_entered": "amount=-50",
+    "actual_behavior": "REPLACE WITH OBSERVED BEHAVIOR FROM EXECUTION",
+    "expected_behavior": "Amount must be numeric and greater than zero",
+    "test_case_id": "TC-063",
+    "timestamp": "REPLACE_AT_RUNTIME"
+  },
+  {
+    "defect_id": "DEF-008",
+    "module": "Fund Transfer",
+    "user_story_id": "US-11",
+    "severity": "Critical",
+    "title": "Zero transfer amount accepted",
+    "input_entered": "amount=0",
+    "actual_behavior": "REPLACE WITH OBSERVED BEHAVIOR FROM EXECUTION",
+    "expected_behavior": "Amount must be greater than zero",
+    "test_case_id": "TC-064",
+    "timestamp": "REPLACE_AT_RUNTIME"
+  }
+]
