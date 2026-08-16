@@ -44,6 +44,7 @@ public abstract class BasePage {
     }
 
     /** Returns the visible-text of every option in a select element. */
+    @SuppressWarnings("null")
     protected List<String> optionTexts(By locator) {
         return new Select(WaitUtils.visible(driver, locator))
                 .getOptions().stream()
